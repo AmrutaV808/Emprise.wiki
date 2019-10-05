@@ -10,3 +10,6 @@
 
 ##
 [MySql Tutorial 2](https://www.tutorialspoint.com/mysql/index.htm)
+
+##
+[MySql_Tutorial_3](https://youtu.be/vIH-f9wQUQs)
