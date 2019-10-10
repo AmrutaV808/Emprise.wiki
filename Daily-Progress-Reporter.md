@@ -8,3 +8,6 @@ Ayushi's Progress
 
 
 Prabha's Progress
+
+1. GitHub tutorial completed
+2. MySQL in progress
