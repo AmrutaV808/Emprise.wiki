@@ -4,7 +4,7 @@ Aparoop's Progress
 
 6 % on the java script 
 
-Day 5 --- moved from bracket to VS code with extensions
+<n>Day 5 --- moved from bracket to VS code with extensions
 
 Ayushi's Progress
 
