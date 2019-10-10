@@ -1,6 +1,6 @@
 Amruta's Progress
 
-Aparoop's Progress
+**Aparoop's Progress**
 
 6 % on the java script 
 
@@ -9,7 +9,7 @@ Aparoop's Progress
 Ayushi's Progress
 
 
-Prabha's Progress
+**Prabha's Progress**
 
 1. GitHub tutorial completed
 2. MySQL in progress
