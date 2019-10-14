@@ -4,7 +4,7 @@ Amruta's Progress
 
 6 % on the java script 
 
-<n>Day 5 --- moved from bracket to VS code with extensions
+<n>Day 5 --- moved from bracket to VS code with extensions</n>
 <n>Day 7 ---- 17 % of course completed
 
 Ayushi's Progress
