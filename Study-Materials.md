@@ -15,3 +15,15 @@
 
 ##
 https://www.tutorialspoint.com/mongodb/index.htm
+
+##
+https://blog.panoply.io/mongodb-and-mysql
+
+##
+https://dzone.com/articles/comparing-mongodb-amp-mysql
+
+##
+https://www.simform.com/mongodb-vs-mysql-databases/
+
+##
+https://severalnines.com/database-blog/mongodb-vs-mysql-nosql-why-mongo-better
