@@ -4,6 +4,7 @@ Amruta's Progress
 3. MongoDB and MySQL comparison sheet created
 4. MySQL practice in progress
 5. Completed- Create, Update, Alter, Insert, Select, Operators, Order by,Group by, Having
+6. In Progress- MySQL-GitHub connection
 
 **Aparoop's Progress**
 
