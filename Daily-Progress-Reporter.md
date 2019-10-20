@@ -3,7 +3,7 @@ Amruta's Progress
 2. MongoDB basics studied
 3. MongoDB and MySQL comparison sheet created
 4. MySQL practice in progress
-5. Completed- Create, Update, Alter, Insert, Select
+5. Completed- Create, Update, Alter, Insert, Select, Operators, Order by,Group by, Having
 
 **Aparoop's Progress**
 
