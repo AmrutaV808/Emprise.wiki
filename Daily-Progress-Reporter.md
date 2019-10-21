@@ -19,8 +19,9 @@ Ayushi's Progress
 **Prabha's Progress**
 
 1. GitHub tutorial completed
-2. MySQL - In Progress* Completed Basics from [MySQL Tutorial](http://www.mysqltutorial.org/)
+2. MySQL - In Progress
+     * Completed Basics from [MySQL Tutorial](http://www.mysqltutorial.org/)
 3. Python - In Progress
-* [Python Object and Data Structure Basics](https://github.com/Pierian-Data/Complete-Python-3-Bootcamp/tree/master/00-Python%20Object%20and%20Data%20Structure%20Basics)
-* [Python Comparison Operators](https://github.com/Pierian-Data/Complete-Python-3-Bootcamp/tree/master/01-Python%20Comparison%20Operators)
-* [Python Statements](https://github.com/Pierian-Data/Complete-Python-3-Bootcamp/tree/master/02-Python%20Statements)
+     * [Python Object and Data Structure Basics](https://github.com/Pierian-Data/Complete-Python-3-Bootcamp/tree/master/00-Python%20Object%20and%20Data%20Structure%20Basics)
+     * [Python Comparison Operators](https://github.com/Pierian-Data/Complete-Python-3-Bootcamp/tree/master/01-Python%20Comparison%20Operators)
+     * [Python Statements](https://github.com/Pierian-Data/Complete-Python-3-Bootcamp/tree/master/02-Python%20Statements)
